@@ -1,0 +1,14 @@
+{
+  "title": "운영 체제",
+  "subtitle": "운영 체제의 세계를 탐험하세요",
+  "windows": "Windows",
+  "windows_desc": "Microsoft의 사용자 친화적 운영 체제",
+  "macos": "macOS",
+  "macos_desc": "Apple의 우아하고 강력한 운영 체제",
+  "linux": "Linux",
+  "linux_desc": "개발자를 위한 오픈 소스 운영 체제",
+  "android": "Android",
+  "android_desc": "Google의 모바일 운영 체제",
+  "learn_more": "더 알아보기",
+  "footer_text": "© 2024 운영 체제. 모든 권리 보유."
+}

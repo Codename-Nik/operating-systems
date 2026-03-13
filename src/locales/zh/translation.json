@@ -1,0 +1,14 @@
+{
+  "title": "操作系统",
+  "subtitle": "探索操作系统的世界",
+  "windows": "Windows",
+  "windows_desc": "微软开发的用户友好操作系统",
+  "macos": "macOS",
+  "macos_desc": "苹果优雅而强大的操作系统",
+  "linux": "Linux",
+  "linux_desc": "为开发者设计的开源操作系统",
+  "android": "Android",
+  "android_desc": "谷歌开发的移动操作系统",
+  "learn_more": "了解更多",
+  "footer_text": "© 2024 操作系统。保留所有权利。"
+}

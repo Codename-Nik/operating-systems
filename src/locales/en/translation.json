@@ -1,0 +1,14 @@
+{
+  "title": "Operating Systems",
+  "subtitle": "Explore the world of operating systems",
+  "windows": "Windows",
+  "windows_desc": "User-friendly operating system by Microsoft",
+  "macos": "macOS",
+  "macos_desc": "Apple's elegant and powerful operating system",
+  "linux": "Linux",
+  "linux_desc": "Open-source operating system for developers",
+  "android": "Android",
+  "android_desc": "Mobile operating system by Google",
+  "learn_more": "Learn More",
+  "footer_text": "© 2024 Operating Systems. All rights reserved."
+}
