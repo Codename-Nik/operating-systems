@@ -1,0 +1,43 @@
+{
+  "short_name": "OS Hub",
+  "name": "Операционные системы | Многоязычное приложение",
+  "icons": [
+    {
+      "src": "icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#764ba2",
+  "orientation": "portrait",
+  "lang": "ru",
+  "dir": "ltr",
+  "description": "Изучайте операционные системы: Windows, macOS, Linux и Android. Поддержка 4 языков.",
+  "categories": ["education", "technology"],
+  "screenshots": [
+    {
+      "src": "images/screenshot-desktop.jpg",
+      "sizes": "1920x1080",
+      "type": "image/jpeg",
+      "platform": "wide",
+      "label": "Desktop view"
+    },
+    {
+      "src": "images/screenshot-mobile.jpg",
+      "sizes": "750x1334",
+      "type": "image/jpeg",
+      "platform": "narrow",
+      "label": "Mobile view"
+    }
+  ]
+}

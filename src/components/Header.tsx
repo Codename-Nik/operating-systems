@@ -11,7 +11,7 @@ const Header: React.FC<HeaderProps> = ({ onLanguageChange, currentLanguage }) =>
   const { t } = useTranslation();
 
   const languages = [
-    { code: 'en', name: 'English', flag: '🇬🇧' },
+    { code: 'en', name: 'English', flag: 'en' },
     { code: 'ru', name: 'Русский', flag: '🇷🇺' },
     { code: 'zh', name: '中文', flag: '🇨🇳' },
     { code: 'ko', name: '한국어', flag: '🇰🇷' }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://OS.ru/sitemap.xml
