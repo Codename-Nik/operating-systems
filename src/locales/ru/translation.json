@@ -31,5 +31,8 @@
   "languages": "Языка",
   "mobile": "Мобильная",
   "desktop": "Десктопная",
-  "category": "Категория"
+  "category": "Категория",
+  "light_theme": "Светлая",
+  "dark_theme": "Тёмная",
+  "system_theme": "Системная"
 }

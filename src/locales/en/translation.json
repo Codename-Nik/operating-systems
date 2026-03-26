@@ -31,5 +31,8 @@
   "languages": "Languages",
   "mobile": "Mobile",
   "desktop": "Desktop",
-  "category": "Category"
+  "category": "Category",
+  "light_theme": "Light",
+  "dark_theme": "Dark",
+  "system_theme": "System"
 }

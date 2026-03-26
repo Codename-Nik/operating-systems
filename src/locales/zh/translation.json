@@ -31,5 +31,8 @@
   "languages": "语言",
   "mobile": "移动",
   "desktop": "桌面",
-  "category": "类别"
+  "category": "类别",
+  "light_theme": "明亮",
+  "dark_theme": "黑暗",
+  "system_theme": "系统"
 }

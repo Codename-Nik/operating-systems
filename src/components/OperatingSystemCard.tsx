@@ -1,6 +1,7 @@
 import React, { useState, MouseEvent } from 'react';
 import { Card, Button, Modal, Row, Col, Badge } from 'react-bootstrap';
 import { useTranslation } from 'react-i18next';
+import { useTheme } from '../context/ThemeContext';
 
 interface OSProps {
   id?: string;
@@ -26,6 +27,7 @@ const OperatingSystemCard: React.FC<OSProps> = ({
   color = '#007bff'
 }) => {
   const { t } = useTranslation();
+  const { currentTheme } = useTheme(); // Переменная используется для темизации модального окна, но само имя не требуется
   const [showModal, setShowModal] = useState<boolean>(false);
 
   const handleClose = (): void => setShowModal(false);
@@ -34,15 +36,6 @@ const OperatingSystemCard: React.FC<OSProps> = ({
   const handleButtonClick = (e: MouseEvent<HTMLButtonElement>): void => {
     e.stopPropagation(); 
     handleShow();
-  };
-
-  const handleModalClick = (e: MouseEvent<HTMLDivElement>): void => {
-    e.stopPropagation();
-  };
-
-  const handleLinkClick = (e: MouseEvent<HTMLAnchorElement>): void => {
-    e.stopPropagation();
-    console.log(`Searching for ${title}`);
   };
 
   const getContrastColor = (bgColor: string): string => {
@@ -54,7 +47,7 @@ const OperatingSystemCard: React.FC<OSProps> = ({
   };
 
   const textColor = getContrastColor(color);
-
+  
   return (
     <>
       <Card 
@@ -111,7 +104,6 @@ const OperatingSystemCard: React.FC<OSProps> = ({
         size="lg" 
         centered
         className="os-modal"
-        onClick={handleModalClick}
       >
         <Modal.Header 
           closeButton 
@@ -186,7 +178,7 @@ const OperatingSystemCard: React.FC<OSProps> = ({
             </div>
           )}
           
-          <div className="additional-info mt-4 p-3 bg-light rounded">
+          <div className="additional-info mt-4 p-3 rounded">
             <Row>
               <Col xs={6}>
                 <small className="text-muted d-block">{t('version') || 'Version'}</small>
@@ -220,7 +212,6 @@ const OperatingSystemCard: React.FC<OSProps> = ({
               textDecoration: 'none',
               marginLeft: '0.5rem'
             }}
-            onClick={handleLinkClick}
           >
             🔍 {t('search_online') || 'Search Online'}
           </a>

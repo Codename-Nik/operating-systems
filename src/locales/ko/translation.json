@@ -31,5 +31,8 @@
   "languages": "언어",
   "mobile": "모바일",
   "desktop": "데스크톱",
-  "category": "카테고리"
+  "category": "카테고리",
+  "light_theme": "라이트",
+  "dark_theme": "다크",
+  "system_theme": "시스템"
 }

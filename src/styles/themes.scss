@@ -1,0 +1,88 @@
+.light-theme {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-text: #666;
+  --card-title: #333;
+  --modal-bg: #ffffff;
+  --modal-text: #212529;
+  --border-color: #dee2e6;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.dark-theme {
+  --bg-primary: #1a1e24;
+  --bg-secondary: #2d2d2d;
+  --text-primary: #f8f9fa;
+  --text-secondary: #adb5bd;
+  --card-bg: rgba(33, 37, 41, 0.95);
+  --card-text: #adb5bd;
+  --card-title: #f8f9fa;
+  --modal-bg: #2d2d2d;
+  --modal-text: #f8f9fa;
+  --border-color: #404040;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  
+  background: linear-gradient(135deg, #1a1e24 0%, #2d2d2d 100%);
+}
+
+body {
+  transition: background 0.3s ease;
+}
+
+.os-card {
+  background: var(--card-bg) !important;
+  
+  .card-title {
+    color: var(--card-title) !important;
+  }
+  
+  .card-text {
+    color: var(--card-text) !important;
+  }
+}
+
+.modal-content {
+  background: var(--modal-bg) !important;
+  color: var(--modal-text) !important;
+}
+
+.modal-header {
+  border-bottom-color: var(--border-color) !important;
+}
+
+.modal-footer {
+  border-top-color: var(--border-color) !important;
+}
+
+.section-title {
+  color: var(--text-primary) !important;
+  
+  &::before {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+}
+
+.additional-info {
+  background: var(--bg-secondary) !important;
+  
+  .text-muted {
+    color: var(--text-secondary) !important;
+  }
+  
+  strong {
+    color: var(--text-primary) !important;
+  }
+}
+
+.features-section {
+  background: rgba(0, 0, 0, 0.3) !important;
+}
+
+.stats-section {
+  background: rgba(0, 0, 0, 0.3) !important;
+}
