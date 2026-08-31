@@ -197,7 +197,7 @@ docker-compose down
 | React Bootstrap | UI компоненты     | 
 | SCSS            | Стилизация        | 
 | i18next         | Локализация       | 
-| SCSS            | Контейнеризация   | 
+| Docker + Nginx  | Контейнеризация   | 
 | Git + GitKraken | Контроль версий   |
 
 ## 📁 Финальная структура проекта
